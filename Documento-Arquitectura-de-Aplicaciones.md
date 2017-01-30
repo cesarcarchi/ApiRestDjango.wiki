@@ -55,3 +55,53 @@ A continuación se describe cada entidad de la base de datos con sus respectivos
 * **Elevación:** almacena todas las elevaciones en las que pueden crecer las plantas.
 * **Productos:** almacena los productos que pueden ser creados a partir de las plantas.
 
+### Requisitos
+
+Para utilizar DjangoRest, necesitamos tener algunas requisitos instalados, los cuales son:
+
+* **Librerias:** debemos tener instaladas las librerias de python (python-setuptools y python-dev). Se los puede instalar con los siguientes comandos:
+* sudo apt-get install python-setuptools
+* sudo apt-get install python-dev
+
+### Entornos Virtuales
+Un entorno virtual de Python es un espacio completamente independiente de otros entornos virtuales y de los paquetes instalados globalmente en el sistema. Este nos servira para instalar la version 1.8 de Django. Se lo puede instalar y crear de la siguiente forma:
+
+* **Instalar:** sudo apt-get install virtualenv python-virtualenv
+* **Crear un entorno:** virtualenv nombre_entorno
+* **Activar el entorno:** Primero debemos ubicarnos en la direccion en donde se encuentra el entorno virtual creado y en la consola digitamos: virtualenv nombre_entorno
+* **Cerrar un entorno:** deactivate
+
+Para instalar librerias o paquetes dentro de nuestro entorno virtual lo hacemos median "PIP" el cual es un administrador de paquetes de Python.
+
+* **Instalar paquete:**pip install nombre_paquete
+
+Como haremos uso de la base de datos postgres, instalamos la libreria "pyscopg2" que es indispensable para poder crear la conexion con nuestra base de datos. Su instalacion seria de la siguiente manera:
+
+* **Agregamos la libreria al sistema:** `sudo apt-get build-dep python-psycopg2`
+* **Instalamos psycopg2:** pip install psycopg2
+
+PAra instalar todos los requerimientos aparte de los ya mencionados se puede acceder al siguiente link, el cual nos permitira descargar un archivo .txt que contiene la lista de librerias faltantes. [Link](https://www.dropbox.com/s/s7urbcunto8nsdp/requirements.txt?dl=0). A este se lo puede instalar con el siguiente comando:
+
+* **Instalar requirements.txt:** `pip install -r requeriments.txt`
+
+Ahora ya tenemos todos los requisitos necesarios para realizar la aplicacion.
+
+### DJANGO-REST
+
+Para crear nuestra Api Rest con django, primero debemos crear un proyecto, lo hacemos de la siguiente manera:
+* `mkdir Proyecto-ac`
+* `cd Proyecto-ac`
+* `django-admin startproject nombre_proyecto`
+* `cd nombre_proyecto`
+
+Despues cambiamos los archivos urls y el settings con nuestros valores, y procedemos a crear una aplicacion para el proyecto que contendra las Apis.
+
+* `python manage.py startapp escuela`
+
+En la aplicacion debemos configurar algunos archivos para que corra con nuestros datos y por ultimo le actualizamos y corremos la aplicacion con los siguientes comandos:
+
+* `python manage.py makemigrations escuela`
+* `python manage.py migrate`
+* `python manage.py createsuperuser`
+* `python manage.py runserver`
+
