@@ -48,4 +48,10 @@ El **API Google Charts** nos permite crear gráficos interactivos, como parte de
 ### Recolección de Información
 La información ya ha sido previamente almacenada en una base de datos postgres.
 
-La base de datos con la que trabajaremos
+A continuación se describe cada entidad de la base de datos con sus respectivos atributos:
+
+* **Plantas:** almacena información referente a cada planta, como por ejemplo: nombre común, nombre vernáculo, detalles,origen, comercialización.
+* **Parte Usada:** almacena la información de la parte utilizada de las plantas.
+* **Elevación:** almacena todas las elevaciones en las que pueden crecer las plantas.
+* **Productos:** almacena los productos que pueden ser creados a partir de las plantas.
+
