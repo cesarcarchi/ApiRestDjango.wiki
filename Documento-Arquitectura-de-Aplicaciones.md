@@ -105,3 +105,9 @@ En la aplicacion debemos configurar algunos archivos para que corra con nuestros
 * `python manage.py createsuperuser`
 * `python manage.py runserver`
 
+----------
+
+* ``
+* ``
+* ``
+* ``
