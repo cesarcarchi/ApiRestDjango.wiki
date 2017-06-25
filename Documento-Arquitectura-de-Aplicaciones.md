@@ -135,3 +135,14 @@ Prefijo
 * `xmlns:dwo="http://www.bbc.co.uk/ontologies/wo/"`
 
 * `xmlns:data="http://www.floraecuador.com/resource/"`
+a
+ab
+abc
+* `<onto:Plant rdf:about="http://www.floraecuador.com/resource/137_Acacia_macracantha">`
+* `<dbo:minimumElevation>0</dbo:minimumElevation>`
+* `<dbp:details>La madera se emplea para fabricar carbon (Imbabura, Pichincha, Loja).</dbp:details>`
+* `<onto:produce>
+  <onto:Producto rdf:about="http://www.floraecuador.com/resource/brea">
+    <dct:title>brea</dct:title>
+  </onto:Producto>
+</onto:produce>`
