@@ -138,16 +138,18 @@ Prefijo
 a
 ab
 abc
-* ```xml
+```xml
 <onto:Plant rdf:about="http://www.floraecuador.com/resource/137_Acacia_macracantha">
 ```
-* ```xml
+a
+```xml
 <dbo:minimumElevation>0</dbo:minimumElevation>
 ```
-* ```
-xml<dbp:details>La madera se emplea para fabricar carbon (Imbabura, Pichincha, Loja).</dbp:details>
+a
+```xml
+<dbp:details>La madera se emplea para fabricar carbon (Imbabura, Pichincha, Loja).</dbp:details>
 ```
-
+a
 
 ```xml
 <onto:produce>
