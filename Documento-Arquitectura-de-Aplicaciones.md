@@ -129,13 +129,13 @@ Prefijo
 xmlns:data="http://www.floraecuador.com/resource/"
 ```
 
-* `xmlns:dct="http://purl.org/dc/terms/"`
-* `xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"`
-* `xmlns:owl="http://www.w3.org/2002/07/owl#"`
-* `xmlns:dbo="http://dbpedia.org/ontology/"`
-* `xmlns:skos="http://www.w3.org/2004/02/skos/core#"`
-* `xmlns:dbr="http://dbpedia.org/resource/"`
-* `xmlns:dbp="http://dbpedia.org/property/"`
+`xmlns:dct="http://purl.org/dc/terms/"
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+xmlns:owl="http://www.w3.org/2002/07/owl#"
+xmlns:dbo="http://dbpedia.org/ontology/"`
+xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+xmlns:dbr="http://dbpedia.org/resource/"
+xmlns:dbp="http://dbpedia.org/property/"`
 
 * `xmlns:onto="http://www.floraecuador.com/ontology/">`
 
