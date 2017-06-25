@@ -146,3 +146,11 @@ abc
     <dct:title>brea</dct:title> <br />
   </onto:Producto> <br />
 </onto:produce>` <br />
+
+```xml
+<onto:produce>
+  <onto:Producto rdf:about="http://www.floraecuador.com/resource/brea">
+    <dct:title>brea</dct:title>
+  </onto:Producto>
+</onto:produce>`
+```
