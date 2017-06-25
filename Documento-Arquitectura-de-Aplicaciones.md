@@ -140,6 +140,8 @@ ab
 abc
 ```xml
 <onto:Plant rdf:about="http://www.floraecuador.com/resource/137_Acacia_macracantha">
+   <p> CODIGO </p>
+</onto:Plant>
 ```
 a
 ```xml
@@ -147,7 +149,7 @@ a
 ```
 a
 ```xml
-<dbp:details>La madera se emplea para fabricar carbon (Imbabura, Pichincha, Loja).</dbp:details>
+<dbp:details>La madera se emplea para fabricar carbon.</dbp:details>
 ```
 a
 
@@ -157,4 +159,73 @@ a
     <dct:title>brea</dct:title>
   </onto:Producto>
 </onto:produce>`
+```
+a
+```xml
+<onto:used>
+  <onto:Part_of_Plant rdf:about="http://www.floraecuador.com/resource/Tallo">
+    <dct:title>Tallo</dct:title>
+  </onto:Part_of_Plant>
+</onto:used>
+```
+a
+```xml
+<dwo:scientific_name>Algarrobo</dwo:scientific_name>
+```
+a
+```xml
+<dbo:maximumElevation>2000</dbo:maximumElevation>
+```
+a
+```xml
+<onto:origin>local </onto:origin>
+```
+a
+```xml
+<onto:province>
+  <onto:Province rdf:about="http://www.floraecuador.com/resource/Esmeraldas">
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/Esmeraldas_Province"/>
+    <onto:region>
+      <onto:Region rdf:about="http://www.floraecuador.com/resource/RegionCosta">
+        <dct:title>Costa</dct:title>
+      </onto:Region>
+    </onto:region>
+    <dct:title>Esmeraldas</dct:title>
+  </onto:Province>
+</onto:province>
+```
+a
+```xml
+<onto:family>
+  <dwo:Family rdf:about="http://www.floraecuador.com/resource/F_Fabaceae">
+    <dct:title>Fabaceae</dct:title>
+  </dwo:Family>
+</onto:family>
+```
+a
+```xml
+<dct:subject>
+  <skos:Concept rdf:about="http://www.floraecuador.com/resource/Combustibles">
+    <skos:definition>Plantas usadas como sustitutos de petróleo</skos:definition>
+    <skos:prefLabel>Combustibles</skos:prefLabel>
+  </skos:Concept>
+</dct:subject>
+```
+a
+```xml
+<onto:commercialization>Combustibles</onto:commercialization>
+```
+a
+```xml
+<onto:protected_area>
+  <onto:Protected_area rdf:about="http://www.floraecuador.com/resource/ParamoCajas">
+    <dct:title>Paramo del Cajas</dct:title>
+  </onto:Protected_area>
+</onto:protected_area>
+```
+a
+```xml
+```
+a
+```xml
 ```
