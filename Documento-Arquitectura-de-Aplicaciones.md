@@ -141,8 +141,8 @@ abc
 * `<onto:Plant rdf:about="http://www.floraecuador.com/resource/137_Acacia_macracantha">`
 * `<dbo:minimumElevation>0</dbo:minimumElevation>`
 * `<dbp:details>La madera se emplea para fabricar carbon (Imbabura, Pichincha, Loja).</dbp:details>`
-* `<onto:produce>
-  <onto:Producto rdf:about="http://www.floraecuador.com/resource/brea">
-    <dct:title>brea</dct:title>
-  </onto:Producto>
-</onto:produce>`
+* `<onto:produce> <br />
+  <onto:Producto rdf:about="http://www.floraecuador.com/resource/brea"> <br />
+    <dct:title>brea</dct:title> <br />
+  </onto:Producto> <br />
+</onto:produce>` <br />
